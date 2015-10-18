@@ -4,6 +4,8 @@ On this page are some examples of the usage of the Fishbans gem.
 Creating a string based on the `get_total_bans` method.
 
 ``` ruby
+require 'fishbans'
+
 username = 'satanicsanta'
 bans = Fishbans.get_total_bans(username)
 if bans.is_a?(Fixnum)
