@@ -3,7 +3,7 @@ Welcome to the wiki for the fishbans Ruby Gem!
 Below you can find a list of methods.
 
 ## List of methods
-### Fishbans
+### [[Fishbans]]
 * `get_all_bans`
 * `get_ban_service`
 * `get_total_bans`
@@ -11,11 +11,11 @@ Below you can find a list of methods.
 * `get_userid`
 * `get_username_history`
 
-### BlockEngine
+### [[BlockEngine]]
 * `get_block`
 * `get_monster`
 
-### PlayerSkins
+### [[PlayerSkins]]
 * `get_player_head`
 * `get_player_front`
 * `get_player_skin`
